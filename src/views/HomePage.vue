@@ -16,7 +16,10 @@
         <div class="weather-card">
 
           <h1>🌤 Prakiraan Cuaca</h1>
-
+          <p class="identity">
+           Nama : Aminanto <br>
+           NIM : 048332946
+          </p>
           <p class="subtitle">
             Data suhu Jakarta per jam
           </p>
@@ -160,7 +163,12 @@ export default defineComponent({
   font-size: 32px;
   margin-bottom: 10px;
 }
-
+.identity {
+  font-size: 16px;
+  font-weight: bold;
+  color: #444;
+  margin-bottom: 10px;
+}
 .subtitle {
   color: gray;
   margin-bottom: 20px;
